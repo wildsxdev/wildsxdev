@@ -15,29 +15,30 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## `01` ⸜☆⸝ MY INFORMATION ⸜☆⸝
+## ♡ `~/wild $ whoami`
 
-> ε(´｡•᎑•`)っ **Hola, soy wild**: desarrollador de software con IA, con conocimientos en ciberseguridad y machine learning.
->
-> **Hi, I'm wild**: AI-powered software developer with knowledge in cybersecurity and machine learning.
-
-- (˶ᵔ ᵕ ᵔ˶) ‹3 Futuro Ingeniero de Software / *Future Software Engineer*
-- (˶ᵔ ᵕ ᵔ˶) ‹3 Especialización en IA, ML y Ciberseguridad / *Focused on AI, ML and Cybersecurity*
-- (˶ᵔ ᵕ ᵔ˶) ‹3 Creador de **CanterX** y **Novi Bot** / *Creator of CanterX and Novi Bot*
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
-
-## `02` ⸜☆⸝ MY PROJECTS ⸜☆⸝
-
-(˶˃ ᵕ ˂˶) **NOVI BOT**: Bot de Discord simple para mi comunidad. / *A simple Discord bot for my community.*
-
-(˶˃ ᵕ ˂˶) **PERFORMANCE SUITE** 🚧: Kit de optimizaciones para Windows, en desarrollo. / *Windows optimization toolkit, in development.*
-
-(˶˃ ᵕ ˂˶) **CANTERX**: Sistema de gestión para clubes y escuelas de formación deportiva. / *Management system for sports clubs and academies.*
+```lua
+local wild = {
+  rol     = "AI Software Developer",
+  futuro  = "Ingeniero de Software / Software Engineer",
+  enfoque = { "IA", "Machine Learning", "Ciberseguridad" },
+  creando = "CanterX",
+}
+```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## `03` ⸜☆⸝ MY LINKS ⸜☆⸝
+## ✿ `~/wild $ ls proyectos/`
+
+| 📌 Pin | ES | EN | Estado |
+|:---:|---|---|:---:|
+| 🤖 **Novi Bot** | Bot de Discord simple para mi comunidad. | A simple Discord bot for my community. | 💬 Discord |
+| ⚡ **Performance Suite** | Kit de optimizaciones para Windows. | Windows optimization toolkit. | 🚧 En desarrollo |
+| ⚽ **CanterX** | Gestión para clubes y escuelas de formación deportiva. | Management system for sports clubs and academies. | 🏟️ Deportes |
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
+
+## ☆ `~/wild $ ping me`
 
 <div align="center">
 
@@ -48,7 +49,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## `04` ⸜☆⸝ MY STACK ⸜☆⸝
+## ♫ `~/wild $ cat stack.txt`
 
 <div align="center">
 
@@ -58,7 +59,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## `05` ⸜☆⸝ MY STATS ⸜☆⸝
+## ♡ `~/wild $ git log --stats`
 
 <div align="center">
 
@@ -74,6 +75,8 @@
 
 <div align="center">
 
-### ᓚ₍ ^. .^₎♡ Gracias por visitar mi perfil / Thanks for visiting 🤗
+### `~/wild $ exit` ✿
+
+Gracias por pasar, vuelve pronto / Thanks for stopping by ♡
 
 </div>
