@@ -30,11 +30,11 @@ local wild = {
 
 ## ✿ `~/wild $ ls proyectos/`
 
-| 📌 Pin | ES | EN | Estado |
+|  Pin | ES | EN | Estado |
 |:---:|---|---|:---:|
-| 🤖 **Novi Bot** | Bot de Discord simple para mi comunidad. | A simple Discord bot for my community. | 💬 Discord |
-| ⚡ **Performance Suite** | Kit de optimizaciones para Windows. | Windows optimization toolkit. | 🚧 En desarrollo |
-| ⚽ **CanterX** | Gestión para clubes y escuelas de formación deportiva. | Management system for sports clubs and academies. | 🏟️ Deportes |
+|  **Novi Bot** | Bot de Discord simple para mi comunidad. | A simple Discord bot for my community. |  Discord |
+|  **Performance Suite** | Kit de optimizaciones para Windows. | Windows optimization toolkit. |  En desarrollo |
+|  **CanterX** | Gestión para clubes y escuelas de formación deportiva. | Management system for sports clubs and academies. | En desarollo |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
