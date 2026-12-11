@@ -4,7 +4,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=900&color=FF5FC8&center=true&vCenter=true&width=700&height=50&lines=WELCOME+TO+MY+PROFILE;BIENVENIDO+A+MI+PERFIL;HOLA%2C+SOY+WILD;AI+SOFTWARE+DEVELOPER;CIBERSEGURIDAD+%26+MACHINE+LEARNING;FUTURE+SOFTWARE+ENGINEER" alt="Welcome to my profile" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=900&color=FF5FC8&center=true&vCenter=true&width=700&height=50&lines=WELCOME+TO+MY+PROFILE;BIENVENIDO+A+MI+PERFIL;HOLA%2C+SOY+DRIFT;AI+SOFTWARE+DEVELOPER;CIBERSEGURIDAD+%26+MACHINE+LEARNING;FUTURE+SOFTWARE+ENGINEER" alt="Welcome to my profile" />
 
 <br/>
 
@@ -15,7 +15,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## ♡ `~/wild $ whoami`
+## ♡ `~/drift $ whoami`
 
 ```lua
 local wild = {
@@ -28,7 +28,7 @@ local wild = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## ✿ `~/wild $ ls proyectos/`
+## ✿ `~/drift $ ls proyectos/`
 
 |  Pin | ES | EN | Estado |
 |:---:|---|---|:---:|
@@ -38,7 +38,7 @@ local wild = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## ☆ `~/wild $ ping me`
+## ☆ `~/drift $ ping me`
 
 <div align="center">
 
@@ -49,7 +49,7 @@ local wild = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## ♫ `~/wild $ cat stack.txt`
+## ♫ `~/drift $ stack.txt`
 
 <div align="center">
 
@@ -59,7 +59,7 @@ local wild = {
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF5FC8,100:5EEAD4&height=3" width="100%" alt="" />
 
-## ♡ `~/wild $ git log --stats`
+## ♡ `~/drift $ git log --stats`
 
 <div align="center">
 
