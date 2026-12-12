@@ -9,7 +9,7 @@
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=wildsxdev&color=FF5FC8&style=for-the-badge&label=VISITAS" alt="Visitas" />
-<img src="https://img.shields.io/github/followers/wildsxdev?style=for-the-badge&logo=github&label=SEGUIDORES&color=5EEAD4" alt="Seguidores" />
+<img src="https://img.shields.io/github/followers/driftdeveloper?style=for-the-badge&logo=github&label=SEGUIDORES&color=5EEAD4" alt="Seguidores" />
 
 </div>
 
